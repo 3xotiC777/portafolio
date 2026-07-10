@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Montoya | Data Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body>
+
+    <!-- Nav -->
+    <nav class="gradient-bg text-white p-6 shadow-xl">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-tight">DIEGO<span class="text-blue-400">MONTOYA</span></h1>
+            <div class="space-x-6">
+                <a href="#habilidades" class="hover:text-blue-400 transition">Habilidades</a>
+                <a href="#proyectos" class="hover:text-blue-400 transition">Proyectos</a>
+                <a href="#contacto" class="bg-blue-600 px-4 py-2 rounded-lg hover:bg-blue-500 transition">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white py-20 px-6 border-t border-slate-800">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Transformando datos en decisiones</h2>
+            <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">Hola, soy <strong>Diego Montoya</strong>, Analista de Datos enfocado en la creación de soluciones visuales y optimización de procesos mediante el análisis estadístico.</p>
+            <div class="flex justify-center gap-4">
+                <span class="bg-slate-800 border border-slate-700 px-4 py-2 rounded-full text-sm"><i class="fab fa-microsoft text-yellow-400 mr-2"></i>Power BI</span>
+                <span class="bg-slate-800 border border-slate-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-database text-blue-400 mr-2"></i>SQL</span>
+                <span class="bg-slate-800 border border-slate-700 px-4 py-2 rounded-full text-sm"><i class="fas fa-file-excel text-green-400 mr-2"></i>Excel</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="py-20 container mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-12 text-slate-800">Mis Herramientas Clave</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center card-hover">
+                <i class="fas fa-chart-bar text-5xl text-yellow-500 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Power BI</h4>
+                <p class="text-gray-600">Creación de dashboards interactivos, modelado de datos DAX y visualización avanzada en Power BI Service.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center card-hover">
+                <i class="fas fa-database text-5xl text-blue-600 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">SQL</h4>
+                <p class="text-gray-600">Extracción, manipulación y limpieza de grandes volúmenes de datos mediante consultas optimizadas.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 text-center card-hover">
+                <i class="fas fa-file-excel text-5xl text-green-600 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Excel</h4>
+                <p class="text-gray-600">Análisis exploratorio, tablas dinámicas y automatización de reportes con Power Query.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="py-20 bg-slate-100 px-6">
+        <div class="container mx-auto">
+            <h3 class="text-3xl font-bold text-center mb-4 text-slate-800">Portafolio de Proyectos</h3>
+            <p class="text-center text-gray-600 mb-12">Dashboards interactivos publicados en Power BI Service</p>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Proyecto 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover border-t-4 border-blue-500">
+                    <div class="p-6">
+                        <span class="text-blue-600 text-xs font-bold uppercase tracking-widest">Educación / Social</span>
+                        <h4 class="text-2xl font-bold mt-2 mb-4">Análisis Icfes 2018-2020</h4>
+                        <p class="text-gray-600 mb-6">Informe del examen nacional de Colombia. Incluye análisis de puntajes por materia y un estudio socioeconómico detallado de los participantes.</p>
+                        <a href="https://app.powerbi.com/view?r=eyJrIjoiZmYzOTIxNDYtYzA4Mi00NTU3LWIxNzEtZjFiOGQxZTgyZDBjIiwidCI6IjdkZmQ0YzExLWI1NjYtNGU3Ni05ZWUyLWQwZTJlZjNiODgxYiIsImMiOjR9" target="_blank" class="inline-block bg-slate-800 text-white px-6 py-2 rounded-lg hover:bg-slate-700 transition font-semibold">Ver Proyecto <i class="fas fa-external-link-alt ml-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover border-t-4 border-purple-500">
+                    <div class="p-6">
+                        <span class="text-purple-600 text-xs font-bold uppercase tracking-widest">Industria / Ventas</span>
+                        <h4 class="text-2xl font-bold mt-2 mb-4">Videojuegos</h4>
+                        <p class="text-gray-600 mb-6">Análisis de ventas globales y puntuaciones. Segmentación por consolas, regiones geográficas y empresas desarrolladoras del sector.</p>
+                        <a href="https://app.powerbi.com/view?r=eyJrIjoiZmExNTVmN2ItNTgzOS00NzFkLWFmNzAtYjE1YzcwZmQzNTRkIiwidCI6IjdkZmQ0YzExLWI1NjYtNGU3Ni05ZWUyLWQwZTJlZjNiODgxYiIsImMiOjR9" target="_blank" class="inline-block bg-slate-800 text-white px-6 py-2 rounded-lg hover:bg-slate-700 transition font-semibold">Ver Proyecto <i class="fas fa-external-link-alt ml-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover border-t-4 border-red-500">
+                    <div class="p-6">
+                        <span class="text-red-600 text-xs font-bold uppercase tracking-widest">Salud / Estilo de Vida</span>
+                        <h4 class="text-2xl font-bold mt-2 mb-4">Estilo de vida personas con depresión</h4>
+                        <p class="text-gray-600 mb-6">Estudio sobre una muestra de 400 mil personas. Analiza la relación entre salud mental, nivel de ingresos, educación y actividad física.</p>
+                        <a href="https://app.powerbi.com/view?r=eyJrIjoiYjMzMmVjZjMtZTExNS00ZDQ2LTg5NmMtMjRhYzk1MzdiZDE0IiwidCI6IjdkZmQ0YzExLWI1NjYtNGU3Ni05ZWUyLWQwZTJlZjNiODgxYiIsImMiOjR9" target="_blank" class="inline-block bg-slate-800 text-white px-6 py-2 rounded-lg hover:bg-slate-700 transition font-semibold">Ver Proyecto <i class="fas fa-external-link-alt ml-2"></i></a>
+                    </div>
+                </div>
+
+                <!-- Proyecto 4 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover border-t-4 border-green-500">
+                    <div class="p-6">
+                        <span class="text-green-600 text-xs font-bold uppercase tracking-widest">Demografía / Economía</span>
+                        <h4 class="text-2xl font-bold mt-2 mb-4">Análisis Demográfico</h4>
+                        <p class="text-gray-600 mb-6">Comportamiento demográfico global (200+ países). Indicadores de PIB, crecimiento poblacional, mortalidad infantil y fertilidad.</p>
+                        <a href="https://app.powerbi.com/view?r=eyJrIjoiMmU0MThlNTQtOWRlOC00YTI5LWEzOGYtYzE3MWZhZDk2ZGQzIiwidCI6IjdkZmQ0YzExLWI1NjYtNGU3Ni05ZWUyLWQwZTJlZjNiODgxYiIsImMiOjR9" target="_blank" class="inline-block bg-slate-800 text-white px-6 py-2 rounded-lg hover:bg-slate-700 transition font-semibold">Ver Proyecto <i class="fas fa-external-link-alt ml-2"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <footer id="contacto" class="py-20 gradient-bg text-white text-center">
+        <h3 class="text-3xl font-bold mb-6">¿Hablamos?</h3>
+        <p class="mb-8 text-gray-400">Estoy disponible para nuevos proyectos y oportunidades en el área de datos.</p>
+        
+        <div class="flex justify-center gap-8">
+            <!-- Botón de Correo -->
+            <a href="mailto:montoya.ramirez.f.diego@gmail.com" class="group flex flex-col items-center gap-2 transition">
+                <div class="w-16 h-16 bg-slate-800 rounded-full flex items-center justify-center group-hover:bg-blue-600 transition">
+                    <i class="fas fa-envelope text-2xl"></i>
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">Email</span>
+            </a>
+
+            <!-- Botón de LinkedIn -->
+            <a href="https://www.linkedin.com/in/diego-montoya-ramirez-a0b72a139/" target="_blank" class="group flex flex-col items-center gap-2 transition">
+                <div class="w-16 h-16 bg-slate-800 rounded-full flex items-center justify-center group-hover:bg-blue-700 transition">
+                    <i class="fab fa-linkedin-in text-2xl"></i>
+                </div>
+                <span class="text-xs text-gray-400 group-hover:text-white">LinkedIn</span>
+            </a>
+        </div>
+
+        <p class="mt-16 text-sm text-gray-500 font-light italic">© 2024 Diego Montoya | Analista de Datos</p>
+    </footer>
+
+</body>
+</html>
